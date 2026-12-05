@@ -86,7 +86,7 @@ a {
 @media (max-width: 650px) {
     :root {
         --side-space: 20px;
-        --inset: 0px;
+        --inset: 20px;
     }
 }
 
