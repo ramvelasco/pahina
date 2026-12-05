@@ -81,15 +81,33 @@ h1, h2, h3 { /* headings use the heading font */
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 24px 70px;
+  height: var(--header-height); /* fixed header height */
+  padding: 0 70px;
   background-color: var(--dark);
   color: var(--cream);
+  line-height: 1.5;
 }
 
 .home-logo {
+  display: block;
   font-family: var(--heading-font);
   font-size: 1.6rem;
   letter-spacing: 1px;
+  margin: -10px 0; /* logo is 60px tall but only takes up 40px of header height (60 - 10 - 10) */
+}
+
+.home-logo img { /* the picture logo */
+  display: block;
+  height: 60px;   /* change this number to make the logo bigger or smaller */
+  width: auto;    /* keeps the logo's proportions */
+}
+
+.logo-placeholder { /* empty box where the logo will go */
+  display: block;
+  width: 158px;
+  height: 60px;
+  border: 1.5px dashed var(--cream);
+  border-radius: 6px;
 }
 
 .home-nav-links {
@@ -99,6 +117,7 @@ h1, h2, h3 { /* headings use the heading font */
 }
 
 .home-nav-links a {
+  display: inline-block;
   padding: 8px 22px;
   border-radius: 30px;
 }
@@ -113,9 +132,16 @@ h1, h2, h3 { /* headings use the heading font */
   color: var(--pink);
 }
 
-.home-nav-icons {
+.header-icons { /* search, wishlist, cart, profile */
   display: flex;
-  gap: 18px;
+  align-items: center;
+  gap: 13px;
+}
+
+.header-icons img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
 .home-menu-button {
